@@ -1,0 +1,17 @@
+{
+  "name": "maya-ai-desktop",
+  "version": "1.0.0",
+  "description": "MAYA AI — Autonomous Personal Windows Desktop AI Assistant",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis --config electron-builder.yml"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  }
+}

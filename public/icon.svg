@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="55%" stop-color="#090F24" />
+      <stop offset="100%" stop-color="#040712" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="faceSkin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0EA" />
+      <stop offset="100%" stop-color="#FCD8CB" />
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#311B4E" />
+      <stop offset="60%" stop-color="#4A236A" />
+      <stop offset="100%" stop-color="#24133D" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="190" fill="none" stroke="url(#ring)" stroke-width="14" opacity="0.88" />
+  <circle cx="256" cy="256" r="168" fill="#0B1128" />
+
+  <!-- Cute Stylized Anime Girlfriend Emblem inside 80% safe zone -->
+  <path d="M162 232 C148 292, 155 362, 178 408 L334 408 C357 362, 364 292, 350 232 C338 158, 304 128, 256 128 C208 128, 174 158, 162 232 Z" fill="url(#hair)" />
+  <path d="M174 406 C182 356, 212 336, 256 336 C300 336, 330 356, 338 406 Z" fill="url(#ring)" />
+  <path d="M188 232 C186 286, 206 322, 256 328 C306 322, 326 286, 324 232 C324 184, 296 160, 256 160 C216 160, 188 184, 188 232 Z" fill="url(#faceSkin)" />
+  <!-- Blush -->
+  <ellipse cx="208" cy="274" rx="16" ry="9" fill="#FB7185" opacity="0.38" />
+  <ellipse cx="304" cy="274" rx="16" ry="9" fill="#FB7185" opacity="0.38" />
+  <!-- Eyes -->
+  <ellipse cx="223" cy="248" rx="16" ry="20" fill="#2D124D" />
+  <circle cx="217" cy="241" r="6" fill="#FFFFFF" />
+  <circle cx="229" cy="257" r="2.8" fill="#FDE68A" />
+  <ellipse cx="289" cy="248" rx="16" ry="20" fill="#2D124D" />
+  <circle cx="283" cy="241" r="6" fill="#FFFFFF" />
+  <circle cx="295" cy="257" r="2.8" fill="#FDE68A" />
+  <!-- Smile -->
+  <path d="M242 292 Q256 303 270 292" fill="none" stroke="#BE185D" stroke-width="5" stroke-linecap="round" />
+  <!-- Bangs -->
+  <path d="M180 236 C178 168, 214 140, 256 140 C298 140, 334 168, 332 236 C320 206, 306 190, 290 184 C294 205, 288 222, 276 234 C272 210, 264 192, 254 184 C250 208, 242 224, 228 234 C226 210, 220 192, 210 184 C198 198, 188 216, 180 236 Z" fill="url(#hair)" />
+  <!-- Hairpin -->
+  <rect x="288" y="198" width="24" height="8" rx="4" transform="rotate(18 300 202)" fill="#F472B6" />
+</svg>

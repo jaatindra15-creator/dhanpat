@@ -1,0 +1,566 @@
+{
+  "memory": {
+    "preferredLanguage": "hinglish",
+    "preferredVoice": "Kore",
+    "voiceSpeed": 1,
+    "videoStyle": "Korean Drama Emotional Cinematic",
+    "videoFormat": "9:16",
+    "frequentlyUsedWebsites": [
+      "https://en.wikipedia.org",
+      "https://runwayml.com",
+      "https://leonardo.ai",
+      "https://canva.com"
+    ],
+    "favoritePromptFormats": [
+      "Cinematic 35mm Film Still — Character + Lighting + Lens + Emotion",
+      "Image-to-Video Camera Motion — Dolly + Ambient Physics + Mood"
+    ],
+    "userName": "Friend",
+    "customNotes": [
+      "Prefers simple Hindi/Hinglish explanations with clear next steps",
+      "Likes 9:16 vertical format for YouTube Shorts & Reels"
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-kdrama-sample",
+      "title": "Monsoon Letter in Seoul",
+      "style": "Korean Drama Emotional Cinematic",
+      "format": "9:16",
+      "platform": "YouTube Shorts",
+      "resolution": "1080p",
+      "storyline": "A quiet architect waits beneath a rain-drenched convenience store awning in Seoul, holding an unsent handwritten letter until footsteps echo across the wet cobblestones.",
+      "characterBible": [
+        {
+          "name": "Seo-yeon",
+          "appearance": "Mid-20s Korean woman, dark hair loosely tied back, expressive warm eyes",
+          "wardrobe": "Olive trench coat over cream knit sweater, carrying a clear umbrella",
+          "personality": "Gentle, nostalgic, quietly resilient"
+        },
+        {
+          "name": "Min-ho",
+          "appearance": "Late-20s Korean man, rain-damp dark hair, subtle tired smile",
+          "wardrobe": "Charcoal wool overcoat, leather messenger bag",
+          "personality": "Earnest, thoughtful, hesitant at first"
+        }
+      ],
+      "locationBible": [
+        {
+          "name": "Twilight Seoul Alleyway",
+          "lighting": "Warm amber paper-lantern glow contrasting cool twilight blue rain",
+          "atmosphere": "Wet reflective cobblestones, soft rising mist, quiet evening calm"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "The Rain Begins",
+          "durationSec": 6,
+          "visualSummary": "Seo-yeon steps under the warm lantern glow holding a clear umbrella.",
+          "imagePrompt": "Cinematic 35mm film still of Seo-yeon, mid-20s Korean woman in olive trench coat and cream sweater holding a clear umbrella in a rain-slicked Seoul alley at twilight, warm amber streetlamp reflections on wet cobblestones, shallow depth of field, emotional K-drama grading",
+          "videoMotionPrompt": "Slow cinematic push-in towards Seo-yeon as soft raindrops streak across the clear umbrella, gentle coat fabric movement, warm lantern bokeh shimmering on wet ground",
+          "narratorVoiceover": "Kabhi kabhi ek adhoora khat, poori kahani se zyada gehra hota hai...",
+          "characterDialogue": "Seo-yeon (softly): \"Kya tum ab bhi usi mod par miloge?\"",
+          "cameraMovement": "Slow 24fps dolly-in, eye-level medium close-up",
+          "transition": "Soft rain-blur cross-dissolve (0.6s)",
+          "musicCue": "Solo felt piano in D minor, gentle vinyl rain texture",
+          "subtitleText": "Kabhi kabhi ek adhoora khat, poori kahani se zyada gehra hota hai."
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Footsteps Across Cobblestones",
+          "durationSec": 6,
+          "visualSummary": "Min-ho appears at the far end of the alley as neon and amber reflections ripple.",
+          "imagePrompt": "Cinematic 35mm wide-angle film still of Min-ho, late-20s Korean man in charcoal overcoat walking through twilight rain in the same Seoul cobblestone alley, warm golden doorway light, atmospheric mist, emotional K-drama tone",
+          "videoMotionPrompt": "Smooth lateral tracking shot as Min-ho walks forward, puddles rippling around footsteps, gentle handheld breath motion",
+          "narratorVoiceover": "Aur jab intezar khatam hota hai, toh waqt ek pal ke liye tham jaata hai.",
+          "characterDialogue": "Min-ho: \"Main der se aaya... par aa gaya.\"",
+          "cameraMovement": "Low-angle tracking shot slowly tilting up",
+          "transition": "L-cut audio bridge into warm close-up",
+          "musicCue": "Warm cello swell joins felt piano",
+          "subtitleText": "Aur jab intezar khatam hota hai, toh waqt ek pal ke liye tham jaata hai."
+        }
+      ],
+      "targetWebsite": "https://runwayml.com",
+      "createdAt": "2026-11-15T01:00:00.000Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-1794752633689",
+      "goal": "Open https://example.com and copy the main heading",
+      "summaryHindi": "Haan Jaan, maine tumhare liye quick step-by-step plan taiyar kar diya hai!",
+      "status": "planned",
+      "progress": 0,
+      "steps": [
+        {
+          "id": "step-1-1794752633689",
+          "title": "Open https://example.com",
+          "detail": "Navigate MAYA browser to https://example.com and capture visible elements.",
+          "engine": "browser",
+          "risk": "safe",
+          "status": "pending",
+          "actionPayload": {
+            "targetUrl": "https://example.com"
+          }
+        },
+        {
+          "id": "step-2-1794752633689",
+          "title": "Execute Requested Action",
+          "detail": "Open https://example.com and copy the main heading",
+          "engine": "browser",
+          "risk": "safe",
+          "status": "pending",
+          "actionPayload": {
+            "targetUrl": "https://example.com"
+          }
+        },
+        {
+          "id": "step-3-1794752633689",
+          "title": "Verify Outcome",
+          "detail": "Confirm the action succeeded and update MAYA clipboard/screen preview.",
+          "engine": "browser",
+          "risk": "safe",
+          "status": "pending"
+        }
+      ],
+      "createdAt": "2026-11-15T14:23:53.689Z",
+      "updatedAt": "2026-11-15T14:23:53.689Z"
+    },
+    {
+      "id": "plan-1794737935487",
+      "goal": "Open example.com and copy heading",
+      "summaryHindi": "Main browser mein example.com kholunga, page ka main heading copy karunga, aur verify karunga ki text sahi se copy ho gaya hai.",
+      "status": "stopped",
+      "progress": 0,
+      "steps": [
+        {
+          "id": "step-1-1794737935487",
+          "title": "Open example.com",
+          "detail": "Navigate the browser to https://example.com and wait for the page to load completely.",
+          "engine": "browser",
+          "risk": "safe",
+          "status": "running",
+          "actionPayload": {
+            "targetUrl": "https://example.com"
+          }
+        },
+        {
+          "id": "step-2-1794737935488",
+          "title": "Locate and copy main heading",
+          "detail": "Find the primary h1 heading element on example.com and copy its text content to the clipboard.",
+          "engine": "browser",
+          "risk": "safe",
+          "status": "pending"
+        },
+        {
+          "id": "step-3-1794737935488",
+          "title": "Verify copied heading",
+          "detail": "Check the clipboard content to confirm the copied text matches the heading displayed on the page.",
+          "engine": "desktop",
+          "risk": "safe",
+          "status": "pending"
+        }
+      ],
+      "createdAt": "2026-11-15T10:18:55.487Z",
+      "updatedAt": "2026-11-15T14:22:32.440Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-1794758806001-vxbw",
+      "timestamp": "2026-11-15T16:06:46.001Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794758805383-g5zm",
+      "timestamp": "2026-11-15T16:06:45.383Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794758804706-p5q1",
+      "timestamp": "2026-11-15T16:06:44.706Z",
+      "type": "verify",
+      "target": "https://www.youtube.com/",
+      "detail": "Haan Jaan, tumhara yeh kaam complete aur verify ho gaya!",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794758804414-cn19",
+      "timestamp": "2026-11-15T16:06:44.414Z",
+      "type": "navigate",
+      "target": "https://www.youtube.com/",
+      "detail": "Opened YouTube in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794758775225-uj4w",
+      "timestamp": "2026-11-15T16:06:15.225Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794758749817-8prk",
+      "timestamp": "2026-11-15T16:05:49.817Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794758748796-q24o",
+      "timestamp": "2026-11-15T16:05:48.796Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794758745260-kiaj",
+      "timestamp": "2026-11-15T16:05:45.260Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752634683-wwxb",
+      "timestamp": "2026-11-15T14:23:54.683Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794752634664-xx4r",
+      "timestamp": "2026-11-15T14:23:54.664Z",
+      "type": "verify",
+      "target": "https://example.com/",
+      "detail": "Haan Jaan, tumhara yeh kaam complete aur verify ho gaya!",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752634402-sd7e",
+      "timestamp": "2026-11-15T14:23:54.402Z",
+      "type": "inspect",
+      "target": "https://example.com/",
+      "detail": "Copied text: \"Example Domain\"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752634206-lrjj",
+      "timestamp": "2026-11-15T14:23:54.206Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752633691-sb4i",
+      "timestamp": "2026-11-15T14:23:53.691Z",
+      "type": "inspect",
+      "target": "Smart Task Planner",
+      "detail": "Created 3-step plan for: \"Open https://example.com and copy the main heading\"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752632993-44q9",
+      "timestamp": "2026-11-15T14:23:52.993Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752555778-n2aa",
+      "timestamp": "2026-11-15T14:22:35.778Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752553617-dt1g",
+      "timestamp": "2026-11-15T14:22:33.617Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752552438-vxz7",
+      "timestamp": "2026-11-15T14:22:32.438Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794752552179-wbv6",
+      "timestamp": "2026-11-15T14:22:32.179Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752551141-ys0d",
+      "timestamp": "2026-11-15T14:22:31.141Z",
+      "type": "desktop",
+      "target": "Windows ZIP Bundle",
+      "detail": "Generated MAYA-AI-Windows-Bundle.zip with all source, build, and setup scripts.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752550745-6r9p",
+      "timestamp": "2026-11-15T14:22:30.745Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752521135-e435",
+      "timestamp": "2026-11-15T14:22:01.135Z",
+      "type": "desktop",
+      "target": "Windows All-in-One Installer",
+      "detail": "Generated single-file MAYA-AI-AllInOne-Installer.cmd for Windows laptop.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752499517-ypml",
+      "timestamp": "2026-11-15T14:21:39.517Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752498224-sytq",
+      "timestamp": "2026-11-15T14:21:38.224Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752496622-druu",
+      "timestamp": "2026-11-15T14:21:36.622Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794752358488-exeq",
+      "timestamp": "2026-11-15T14:19:18.488Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Inspected Example Domain (0 interactive elements detected).",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737979804-a1xd",
+      "timestamp": "2026-11-15T10:19:39.804Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794737979685-s7ux",
+      "timestamp": "2026-11-15T10:19:39.685Z",
+      "type": "inspect",
+      "target": "https://example.com/",
+      "detail": "Copied to MAYA clipboard: \"This domain is for use in documentation examples without needing permission. Thi\"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737979645-h2p3",
+      "timestamp": "2026-11-15T10:19:39.645Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737955102-ulck",
+      "timestamp": "2026-11-15T10:19:15.102Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737935489-gybf",
+      "timestamp": "2026-11-15T10:18:55.489Z",
+      "type": "inspect",
+      "target": "Smart Task Planner",
+      "detail": "Created 3-step plan for: \"Open example.com and copy heading\"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737918336-95l0",
+      "timestamp": "2026-11-15T10:18:38.336Z",
+      "type": "inspect",
+      "target": "https://example.com/",
+      "detail": "Copied text: \"This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it \"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737879179-7xcg",
+      "timestamp": "2026-11-15T10:17:59.179Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794737870913-of8w",
+      "timestamp": "2026-11-15T10:17:50.913Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794737866362-mvls",
+      "timestamp": "2026-11-15T10:17:46.362Z",
+      "type": "inspect",
+      "target": "https://example.com/",
+      "detail": "Copied text: \"This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it \"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737857132-dsnv",
+      "timestamp": "2026-11-15T10:17:37.132Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737846951-aulq",
+      "timestamp": "2026-11-15T10:17:26.951Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794737810273-m9u1",
+      "timestamp": "2026-11-15T10:16:50.273Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737701635-abg7",
+      "timestamp": "2026-11-15T10:15:01.635Z",
+      "type": "inspect",
+      "target": "https://example.com/",
+      "detail": "Copied text: \"This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it \"",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737633193-ge6a",
+      "timestamp": "2026-11-15T10:13:53.193Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794737628373-3rb7",
+      "timestamp": "2026-11-15T10:13:48.373Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737591436-suni",
+      "timestamp": "2026-11-15T10:13:11.436Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737413865-6r6f",
+      "timestamp": "2026-11-15T10:10:13.865Z",
+      "type": "desktop",
+      "target": "Gemini Live Voice",
+      "detail": "Connected Live voice session (Kore, hinglish)",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737124298-p7gt",
+      "timestamp": "2026-11-15T10:05:24.298Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-1794737124010-le4v",
+      "timestamp": "2026-11-15T10:05:24.010Z",
+      "type": "navigate",
+      "target": "https://example.com/",
+      "detail": "Opened Example Domain in Playwright Chromium.",
+      "status": "ok"
+    },
+    {
+      "id": "log-1794737088726-2kui",
+      "timestamp": "2026-11-15T10:04:48.726Z",
+      "type": "stop",
+      "target": "ALL ENGINES",
+      "detail": "Emergency STOP triggered by user — automation halted immediately.",
+      "status": "stopped"
+    },
+    {
+      "id": "log-init-1",
+      "timestamp": "2026-11-15T09:49:02.098Z",
+      "type": "verify",
+      "target": "MAYA Core",
+      "detail": "Initialized local preference memory and safe workspace directory",
+      "status": "ok"
+    }
+  ],
+  "researchReports": [],
+  "scheduledTasks": [
+    {
+      "id": "sched-morning-brief",
+      "title": "Daily Project Workspace Check",
+      "command": "Check maya_workspace folder for new scripts and summarize pending tasks",
+      "scheduleTime": "09:00",
+      "recurrence": "daily",
+      "enabled": false
+    }
+  ],
+  "savedPrompts": [
+    {
+      "id": "prompt-kdrama-still",
+      "title": "K-Drama Rainy Twilight Still",
+      "category": "Image Prompt",
+      "prompt": "35mm cinematic film frame, rainy Seoul cobblestone street at twilight, warm amber lantern glow vs cool indigo sky, shallow depth of field, authentic emotion, subtle film grain",
+      "createdAt": "2026-11-15T01:00:00.000Z"
+    },
+    {
+      "id": "prompt-yt-thumb",
+      "title": "High-Contrast Tech Tutorial Thumbnail",
+      "category": "YouTube Thumbnail",
+      "prompt": "Clean studio editorial composition, dramatic rim lighting, expressive reaction subject on left third, luminous holographic UI elements on right, deep midnight background, sharp focal clarity",
+      "createdAt": "2026-11-15T01:00:00.000Z"
+    }
+  ]
+}

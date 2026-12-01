@@ -1,0 +1,35 @@
+appId: com.mayaai.desktop
+productName: MAYA AI
+copyright: Copyright © 2026 MAYA AI
+directories:
+  output: dist
+  buildResources: .
+files:
+  - main.cjs
+  - preload.cjs
+  - windowsAutomation.cjs
+  - icon.svg
+  - from: ../dist
+    to: app/dist
+  - from: ../server.ts
+    to: app/server.ts
+  - from: ../server
+    to: app/server
+  - from: ../src/types
+    to: app/src/types
+  - from: ../package.json
+    to: app/package.json
+  - from: ../node_modules
+    to: app/node_modules
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: MAYA AI
